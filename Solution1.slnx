@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Capadatos/Capadatos.csproj" Id="8e9ee747-20a2-4a5c-9916-84757e4e6948" />
+  <Project Path="CAPA_DE_NEGOCIO/CAPA_DE_NEGOCIO.csproj" Id="fa4c5fed-6946-4d29-b9ba-2bb5e3e6f218" />
+  <Project Path="Clientes/Clientes.csproj" Id="dc476b70-7d3a-42d1-85dd-708f9539b6a5" />
+  <Project Path="Productoss/Productoss.csproj" Id="a1cc0032-1c2d-4e90-b519-76a225dfc396" />
+  <Project Path="Ventass/Ventass(ventana).csproj" Id="411c0861-cfa0-4f78-a1a3-288cb4d8d8d6" />
+  <Project Path="WindowsFormsApp1/Inicio.csproj" Id="76e0d2ab-8147-4d21-84f6-4c0abebc3f26" />
+</Solution>
